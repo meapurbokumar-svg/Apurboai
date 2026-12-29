@@ -1,0 +1,6 @@
+{
+  "name": "Apurbo",
+  "description": "Professional multimodal AI chat assistant with multi-tab conversations, photo upload, colorful dark and light themes, and no API key required for users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
